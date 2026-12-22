@@ -1,0 +1,16 @@
+# 인증키
+.env
+*.key
+*secret*
+# 내려받은 자료 및 QGIS 프로젝트(인증키가 포함될 수 있음)
+*.gpkg
+*.gpkg-*
+*.geojson
+*.qgs
+*.qgz
+*.xml
+# Python
+__pycache__/
+*.pyc
+# 배포용 압축 파일
+*.zip

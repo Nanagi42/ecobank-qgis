@@ -1,0 +1,13 @@
+[general]
+name=EcoBank QGIS
+qgisMinimumVersion=3.22
+description=에코뱅크 오픈API 자료 조회 및 GeoPackage 저장
+about=국립생태원 에코뱅크 오픈API 자료를 QGIS에서 조회하고 GeoPackage로 저장하기 위한 플러그인입니다. 현재는 인증키 설정 기능만 있습니다.
+version=0.0.1
+author=Nanagi42
+repository=https://github.com/Nanagi42/ecobank-qgis
+tracker=https://github.com/Nanagi42/ecobank-qgis/issues
+homepage=https://github.com/Nanagi42/ecobank-qgis
+category=Web
+experimental=True
+deprecated=False
